@@ -1,0 +1,70 @@
+# =========================
+# Unity generated folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# =========================
+# Memory & recordings
+# =========================
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# =========================
+# IDE / Editor files
+# =========================
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Unity specific
+# =========================
+*.log
+sysinfo.txt
+
+# Crashlytics
+crashlytics-build.properties
+
+# Test Runner
+InitTestScene*.unity*
+
+# Addressables
+/ServerData
+/[Aa]ssets/StreamingAssets/aa*
+/[Aa]ssets/AddressableAssetsData/*
+!/[Aa]ssets/AddressableAssetsData/*.asset
+
+# Visual Scripting
+/[Aa]ssets/Unity.VisualScripting.Generated/
+
+# =========================
+# Build artifacts
+# =========================
+*.apk
+*.aab
+*.app
+*.unitypackage
+
